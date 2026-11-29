@@ -1,0 +1,14 @@
+.build/
+.swiftpm/
+Build/
+.DS_Store
+
+# Local ECG inputs, app state and packaged builds
+*.pdf
+*.PDF
+*.zip
+*.dmg
+0_ecg/
+Personal/
+Reviews/
+Interpretations/
